@@ -1,0 +1,89 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║           🏋️  P90X WORKOUT TRACKER 💪                     ║
+║                                                           ║
+║                   QUICK START GUIDE                       ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+📦 WHAT'S INCLUDED:
+   ✓ Mobile-optimized web app
+   ✓ All 13 P90X workout routines
+   ✓ 90-day Classic schedule built-in
+   ✓ Exercise logging (reps & weights)
+   ✓ Progress tracking
+   ✓ Works offline after installation
+
+🚀 3 WAYS TO USE:
+
+┌─────────────────────────────────────────────────────────┐
+│ 1. EASIEST: Upload to GitHub Pages (FREE)              │
+│    • Create GitHub account (free)                       │
+│    • Upload files to new repository                     │
+│    • Enable Pages in Settings                           │
+│    • Access from anywhere!                              │
+└─────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────┐
+│ 2. QUICK TEST: Run local server                        │
+│    • Extract ZIP on your computer                       │
+│    • Open terminal/command prompt                       │
+│    • Run: python3 server.py                            │
+│    • Open URL on your phone (same WiFi)                │
+└─────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────┐
+│ 3. INSTALL AS APP: (After hosting online)              │
+│    • Open URL in phone browser                          │
+│    • iPhone: Share → "Add to Home Screen"              │
+│    • Android: Menu (⋮) → "Install App"                 │
+└─────────────────────────────────────────────────────────┘
+
+💡 APP FEATURES:
+
+   🏠 HOME SCREEN
+      • Current day tracker (1-90)
+      • Progress bar
+      • Workout selector
+      • Quick stats
+
+   💪 WORKOUT SCREEN
+      • Full exercise list
+      • Log reps for each exercise
+      • Log weights for each exercise
+      • Complete/cancel options
+
+   📊 PROGRESS SCREEN
+      • Days completed
+      • Total workouts
+      • Workout history
+      • Performance stats
+
+🔒 PRIVACY:
+   • All data stored on YOUR device only
+   • No accounts, no login
+   • No data sent anywhere
+   • 100% private
+
+📱 WORKS ON:
+   ✓ iPhone (iOS 11+)
+   ✓ Android (5.0+)
+   ✓ Any modern browser
+   ✓ Tablets too!
+
+📝 P90X CLASSIC SCHEDULE:
+   • 90 days total
+   • 3 phases
+   • Recovery weeks (4, 8, 12)
+   • Recommended workout each day
+
+🎯 READY TO START?
+
+   1. Extract the ZIP file
+   2. Read the README.md for detailed instructions
+   3. Choose your hosting method
+   4. Start logging workouts!
+
+   BRING IT! 🔥💪
+
+═══════════════════════════════════════════════════════════
